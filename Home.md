@@ -179,6 +179,6 @@
 3、数据指标汇总表
 ![](https://i0.hdslb.com/bfs/article/73dd4dd4f2faf058eb46de92322c168c47c1782c.png@942w_2532h_progressive.png)
 
-![](https://i0.hdslb.com/bfs/article/73dd4dd4f2faf058eb46de92322c168c47c1782c.png@942w_2532h_progressive.png)
+
 
 
